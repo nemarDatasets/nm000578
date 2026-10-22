@@ -1,0 +1,73 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "enriched",
+  "authors": {
+    "Yeh, C.-H.": {}
+  },
+  "title": "Example raw STN LFP OFF and ON levodopa (Yeh et al. 2020, MRC BNDU 'Analysis of non-linearities') - private NEMAR copy",
+  "license": "CC-BY-SA-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "ieeg"
+  ],
+  "resource_type_specific": "iEEG Dataset",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/nemarDatasets/nm000578",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm000578",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "sizes": [
+    "16.01 MB (6 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".json",
+    ".py",
+    ".tsv",
+    ".vhdr",
+    ".vmrk",
+    ".zip"
+  ],
+  "description": "Example local field potential (LFP) recordings from deep brain stimulation electrodes in the subthalamic nucleus of one patient with Parkinson's disease, recorded OFF and ON levodopa medication. The data come from the MRC Brain Network Dynamics Unit release 'Analysis of non-linearities' (University of Oxford, 2020), which accompanies a MATLAB code package for analysing beta-band non-linearities, waveform sharpness and DoNgap, as described in Yeh et al. 2020, Clin Neurophysiol 131:2086. The dataset contains two continuous recordings of six bipolar STN channels sampled at 1000 Hz, totalling about 385 seconds.",
+  "methods_description": "Six bipolar LFP channels (right and left STN: 01, 12, 23 contact pairs) were recorded at 1000 Hz in one patient with Parkinson's disease, in OFF and ON levodopa states. The original release text files were converted to BrainVision float32 format at the release's printed precision. Units are not stated in the release.",
+  "keywords": [
+    {
+      "term": "Local field potential"
+    },
+    {
+      "term": "Subthalamic Nucleus",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D020531"
+    },
+    {
+      "term": "Parkinson Disease",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D010300"
+    },
+    {
+      "term": "Deep Brain Stimulation",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D046690"
+    },
+    {
+      "term": "Levodopa",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D007980"
+    },
+    {
+      "term": "beta oscillations"
+    },
+    {
+      "term": "non-linearity"
+    }
+  ],
+  "source_hash": "ebb93408d6154ac984904218cddc915769643a2bb8658ee04a15f2dc04f08aa3"
+}

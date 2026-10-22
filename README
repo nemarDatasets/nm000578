@@ -1,0 +1,19 @@
+# Example raw STN LFP OFF and ON levodopa (Yeh et al. 2020; MRC BNDU) - PRIVATE NEMAR COPY
+
+Private NEMAR copy of the MRC BNDU Data Sharing Platform (University of Oxford) record 'Analysis of non-linearities' (https://data.mrc.ox.ac.uk/data-set/analysis_of_non-linearities); do not publish. The record is released under CC BY-SA 4.0 behind the platform's login and download form; this copy was deposited as a PRIVATE, never-published NEMAR dataset by decision of Bruno Aristimunha (October 2026: "push everything to nemar private").
+
+## Source
+- MRC BNDU Data Sharing Platform, 'Analysis of non-linearities' (https://data.mrc.ox.ac.uk/data-set/analysis_of_non-linearities). Author: Chien-Hung Yeh; copyright University of Oxford 2020;
+  licence CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/legalcode.txt), as stated in the release README.
+- Publication: Yeh C-H et al. Clin Neurophysiol 2020;131:2086 (analysis of beta-band non-linearities, sharpness and DoNgap).
+- The release is a MATLAB code package with two example data files: "OFFx.txt and ONx.txt: example real raw local field
+  potentials (LFPs) from deep brain stimulation electrodes in the subthalamic nucleus in a patient with Parkinson's OFF and ON
+  their levodopa medication" (release README).
+
+## Contents
+- One patient (`sub-01`), two continuous recordings (`acq-medoff`, `acq-medon`), 6 bipolar STN channels (rstn01, rstn12,
+  rstn23, lstn01, lstn12, lstn23), 1000 Hz, 385.1 s in total (0.1070 h). Units are not stated in the release
+  (`n/a`).
+- Values written as float32; each value printed with the release's number of decimals equals the release text (checked for
+  every cell). The first row of ONx.txt has an empty rstn01 cell, written as NaN (noted in events.tsv).
+- `sourcedata/bndu-analysis_of_non-linearities/PD_sharp_DoN_share.zip`: the release, unchanged (code + text files).

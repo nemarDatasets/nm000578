@@ -1,0 +1,25 @@
+{
+  "Name": "Example raw STN LFP OFF and ON levodopa (Yeh et al. 2020, MRC BNDU 'Analysis of non-linearities') - private NEMAR copy",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-SA-4.0",
+  "Authors": [
+    "Yeh, C.-H."
+  ],
+  "HowToAcknowledge": "Cite Yeh C-H et al. 2020, Clin Neurophysiol 131:2086 and the MRC BNDU record 'Analysis of non-linearities' (University of Oxford, 2020).",
+  "ReferencesAndLinks": [
+    "https://data.mrc.ox.ac.uk/data-set/analysis_of_non-linearities"
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "https://data.mrc.ox.ac.uk/data-set/analysis_of_non-linearities",
+      "Version": "PD_sharp_DoN_share.zip 7,538,929 B sha256 1c9e8955842747b0c35af19c8568441edb281f340acbf52821a118bf8efa14e0"
+    }
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "kmrc1022_conv_mrc.py",
+      "Description": "Text columns to BrainVision float32 (exact at the release's printed precision); release zip in sourcedata/."
+    }
+  ]
+}

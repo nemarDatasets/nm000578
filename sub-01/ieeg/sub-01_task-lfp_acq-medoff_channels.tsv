@@ -1,0 +1,7 @@
+name	type	units	low_cutoff	high_cutoff	sampling_frequency	reference	group	status	status_description	description
+rstn01	DBS	n/a	n/a	n/a	1000.0	bipolar	rstn	good	n/a	right STN bipolar LFP, contacts 0-1 (release column name)
+rstn12	DBS	n/a	n/a	n/a	1000.0	bipolar	rstn	good	n/a	right STN bipolar LFP, contacts 1-2 (release column name)
+rstn23	DBS	n/a	n/a	n/a	1000.0	bipolar	rstn	good	n/a	right STN bipolar LFP, contacts 2-3 (release column name)
+lstn01	DBS	n/a	n/a	n/a	1000.0	bipolar	lstn	good	n/a	left STN bipolar LFP, contacts 0-1 (release column name)
+lstn12	DBS	n/a	n/a	n/a	1000.0	bipolar	lstn	good	n/a	left STN bipolar LFP, contacts 1-2 (release column name)
+lstn23	DBS	n/a	n/a	n/a	1000.0	bipolar	lstn	good	n/a	left STN bipolar LFP, contacts 2-3 (release column name)

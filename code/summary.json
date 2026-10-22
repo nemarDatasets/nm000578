@@ -1,0 +1,10 @@
+{
+ "mode": "s154",
+ "runs": 2,
+ "subjects": [
+  "sub-01"
+ ],
+ "hours": 0.10698361111111111,
+ "rt_all": true,
+ "sourcedata_identical_after_header": true
+}

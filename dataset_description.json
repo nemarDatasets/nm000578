@@ -1,5 +1,5 @@
 {
-  "Name": "Example raw STN LFP OFF and ON levodopa (Yeh et al. 2020, MRC BNDU 'Analysis of non-linearities') - private NEMAR copy",
+  "Name": "Subthalamic nucleus local field potentials off and on levodopa in Parkinson's disease",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-SA-4.0",
@@ -8,7 +8,8 @@
   ],
   "HowToAcknowledge": "Cite Yeh C-H et al. 2020, Clin Neurophysiol 131:2086 and the MRC BNDU record 'Analysis of non-linearities' (University of Oxford, 2020).",
   "ReferencesAndLinks": [
-    "https://data.mrc.ox.ac.uk/data-set/analysis_of_non-linearities"
+    "https://data.mrc.ox.ac.uk/data-set/analysis_of_non-linearities",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC7115847/"
   ],
   "SourceDatasets": [
     {
@@ -21,5 +22,9 @@
       "Name": "kmrc1022_conv_mrc.py",
       "Description": "Text columns to BrainVision float32 (exact at the release's printed precision); release zip in sourcedata/."
     }
+  ],
+  "Version": "1.0.1",
+  "EthicsApprovals": [
+    "Local ethics committee at the Charité, University Medicine Berlin, Campus Virchow, Berlin, Germany; written informed consent from all participants (Yeh et al. 2020, PMC7115847)."
   ]
 }

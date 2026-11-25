@@ -17,3 +17,7 @@ Private NEMAR copy of the MRC BNDU Data Sharing Platform (University of Oxford) 
 - Values written as float32; each value printed with the release's number of decimals equals the release text (checked for
   every cell). The first row of ONx.txt has an empty rstn01 cell, written as NaN (noted in events.tsv).
 - `sourcedata/bndu-analysis_of_non-linearities/PD_sharp_DoN_share.zip`: the release, unchanged (code + text files).
+
+## Ethics
+
+Local ethics committee at the Charité, University Medicine Berlin, Campus Virchow, Berlin, Germany; written informed consent from all participants (Yeh et al. 2020, PMC7115847).

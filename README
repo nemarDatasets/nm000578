@@ -1,8 +1,6 @@
-# Example raw STN LFP OFF and ON levodopa (Yeh et al. 2020; MRC BNDU) - PRIVATE NEMAR COPY
+# Example raw STN LFP OFF and ON levodopa (Yeh et al. 2020; MRC BNDU)
 
-Private NEMAR copy of the MRC BNDU Data Sharing Platform (University of Oxford) record 'Analysis of non-linearities' (https://data.mrc.ox.ac.uk/data-set/analysis_of_non-linearities); do not publish. The record is released under CC BY-SA 4.0 behind the platform's login and download form; this copy was deposited as a PRIVATE, never-published NEMAR dataset by decision of Bruno Aristimunha (October 2026: "push everything to nemar private").
-
-## Source
+NEMAR BIDS release of the MRC BNDU Data Sharing Platform (University of Oxford) record 'Analysis of non-linearities' (https://data.mrc.ox.ac.uk/data-set/analysis_of_non-linearities). The record is released under CC BY-SA 4.0 behind the platform's login and download form.## Source
 - MRC BNDU Data Sharing Platform, 'Analysis of non-linearities' (https://data.mrc.ox.ac.uk/data-set/analysis_of_non-linearities). Author: Chien-Hung Yeh; copyright University of Oxford 2020;
   licence CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/legalcode.txt), as stated in the release README.
 - Publication: Yeh C-H et al. Clin Neurophysiol 2020;131:2086 (analysis of beta-band non-linearities, sharpness and DoNgap).

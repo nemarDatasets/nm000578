@@ -1,6 +1,11 @@
 # Example raw STN LFP OFF and ON levodopa (Yeh et al. 2020; MRC BNDU)
 
-NEMAR BIDS release of the MRC BNDU Data Sharing Platform (University of Oxford) record 'Analysis of non-linearities' (https://data.mrc.ox.ac.uk/data-set/analysis_of_non-linearities). The record is released under CC BY-SA 4.0 behind the platform's login and download form.## Source
+NEMAR BIDS release of the MRC BNDU Data Sharing Platform (University of Oxford) record 'Analysis of non-linearities' (https://data.mrc.ox.ac.uk/data-set/analysis_of_non-linearities). The record is released under CC BY-SA 4.0 behind the platform's login and download form.
+## Citation and contact
+
+Yeh, C.-H.. "Example raw STN LFP OFF and ON levodopa (Yeh et al. 2020; MRC BNDU)". https://data.mrc.ox.ac.uk/data-set/analysis_of_non-linearities. This deposit is a signal-identical BIDS conversion of that release.
+
+## Source
 - MRC BNDU Data Sharing Platform, 'Analysis of non-linearities' (https://data.mrc.ox.ac.uk/data-set/analysis_of_non-linearities). Author: Chien-Hung Yeh; copyright University of Oxford 2020;
   licence CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/legalcode.txt), as stated in the release README.
 - Publication: Yeh C-H et al. Clin Neurophysiol 2020;131:2086 (analysis of beta-band non-linearities, sharpness and DoNgap).
@@ -19,3 +24,12 @@ NEMAR BIDS release of the MRC BNDU Data Sharing Platform (University of Oxford) 
 ## Ethics
 
 Local ethics committee at the Charité, University Medicine Berlin, Campus Virchow, Berlin, Germany; written informed consent from all participants (Yeh et al. 2020, PMC7115847).
+
+## Licence and ethics status (2026-12-02)
+
+- Licence recorded for this deposit: CC-BY-SA-4.0. Where the source record states no licence, reuse only under the source record's terms until the authors confirm a licence (not yet confirmed for this deposit).
+- Ethics approvals recorded in dataset_description.json: Local ethics committee at the Charité, University Medicine Berlin, Campus Virchow, Berlin, Germany; written informed consent from all participants (Yeh et al. 2020, PMC7115847)..
+
+## At a glance
+
+- 1 participant(s); task(s): lfp (conversion is signal-identical; details in Conversion below).

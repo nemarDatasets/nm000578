@@ -1,5 +1,5 @@
 {
-  "Name": "Subthalamic nucleus local field potentials off and on levodopa in Parkinson's disease",
+  "Name": "Example raw STN LFP OFF and ON levodopa (Yeh et al. 2020; MRC BNDU)",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-SA-4.0",
@@ -23,7 +23,7 @@
       "Description": "Text columns to BrainVision float32 (exact at the release's printed precision); release zip in sourcedata/."
     }
   ],
-  "Version": "1.0.1",
+  "Version": "1.0.2",
   "EthicsApprovals": [
     "Local ethics committee at the Charité, University Medicine Berlin, Campus Virchow, Berlin, Germany; written informed consent from all participants (Yeh et al. 2020, PMC7115847)."
   ]

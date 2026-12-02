@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "enriched",
-  "title": "Subthalamic nucleus local field potentials off and on levodopa in Parkinson's disease",
-  "description": "Example raw local field potential (LFP) recordings from deep brain stimulation electrodes in the subthalamic nucleus of a single patient with Parkinson's disease, recorded OFF and ON levodopa medication. The data comprise two continuous 1000 Hz recordings across six bipolar channels (about 385 s in total). They accompany a MATLAB code package for analysing beta-band non-linearities, namely waveform sharpness and the DoN gap.",
-  "methods_description": "Continuous STN LFPs were recorded from bilateral deep brain stimulation electrodes as six bipolar channels (rstn01, rstn12, rstn23, lstn01, lstn12, lstn23) at 1000 Hz, with one OFF-medication and one ON-medication recording. The original text columns were converted to BrainVision float32 format.",
+  "title": "Example raw STN LFP OFF and ON levodopa (Yeh et al. 2020; MRC BNDU)",
+  "description": "Example local field potential (LFP) recordings from subthalamic nucleus deep brain stimulation electrodes in a single patient with Parkinson's disease, recorded OFF and ON levodopa medication. The data come from the MRC BNDU 'Analysis of non-linearities' release and support analysis of beta-band non-linearities such as sharpness and DoNgap. This BIDS conversion contains two recordings (medication OFF and ON), each with six bipolar STN channels sampled at 1000 Hz, totaling about 385 seconds across both recordings.",
+  "methods_description": "Continuous bipolar LFP recordings from left and right subthalamic nucleus contacts (01, 12, 23) at 1000 Hz in one Parkinson's disease patient, in medication OFF and ON states. Original text-column data were converted to BrainVision float32 format, preserving the release's printed precision.",
   "license": "CC-BY-SA-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -11,26 +11,33 @@
   },
   "keywords": [
     {
-      "term": "Parkinson Disease",
-      "subject_scheme": "MeSH"
-    },
-    {
-      "term": "Levodopa",
-      "subject_scheme": "MeSH"
-    },
-    {
-      "term": "Deep Brain Stimulation",
-      "subject_scheme": "MeSH"
+      "term": "local field potential"
     },
     {
       "term": "Subthalamic Nucleus",
-      "subject_scheme": "MeSH"
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D020531"
     },
     {
-      "term": "Local field potentials"
+      "term": "Parkinson Disease",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D010300"
     },
     {
-      "term": "Beta oscillations"
+      "term": "Deep Brain Stimulation",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D046690"
+    },
+    {
+      "term": "Levodopa",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D007980"
+    },
+    {
+      "term": "beta oscillations"
+    },
+    {
+      "term": "non-linearities"
     }
   ],
   "related_identifiers": [
@@ -64,5 +71,5 @@
     ".yml",
     ".zip"
   ],
-  "source_hash": "11814d43dcecb5440e96ce7862a35c380f108b45fd1d70a5c7dd4b9b1366475c"
+  "source_hash": "8434e338b0acca75b5870cd396af3a3478deca49f49adbd7ec41385a787443d6"
 }

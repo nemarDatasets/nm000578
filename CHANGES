@@ -1,3 +1,6 @@
+1.0.3 2026-12-06
+  - events.json: column descriptions added (enrich_events).
+
 1.0.2 2026-12-02
   - Enrichment: Name "Subthalamic nucleus local field potentials off and on levodopa in Parkinson's disease" -> author title.
   - Enrichment: README citation section.

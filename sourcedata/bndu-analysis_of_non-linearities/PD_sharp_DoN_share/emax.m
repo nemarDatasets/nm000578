@@ -16,7 +16,7 @@
 %     
 %
 %  code writer:Norden Huang (NASA GSFC)	November 11, 1999
-% footnote:S.C.Su 2009/05/14
+% footnote:S.C.Su 2009
 
 function [ma, ta]=emax(x)
  

@@ -25,7 +25,7 @@
 % S.C.Su    Sep. 2009(NCU Rcada)combine noh.m and calcqf.m together
 %           as a new mfile FAquadrature.m  
 %  in order to integrate all m file in a group type         
-%footnote: S.C.Su (2009/09/07)
+%footnote: S.C.Su (2009)
 %
 % 1. Two extra normalization before quad
 % 2.use function noh to form the analytical signal with quadratrue formula
@@ -80,7 +80,7 @@ f=instfreq;
 %  6 Instantaneous Frequency.ppt
 %
 % code writer: Karin Blank (karin.blank@nasa.gov) for Norden Huang (5/6/05),code originally from nfame.m
-% footnote:S.C.Su 2009/04/18
+% footnote:S.C.Su 2009
 %
 % There are only one loop in this code dealing with 1D IMF.
 %  1.check input,flip signal if necessary
@@ -167,7 +167,7 @@ end
 %  6 Instantaneous Frequency.ppt
 %
 % code writer: Karin Blank (karin.blank@nasa.gov) for Norden Huang (5/6/05)
-% footnote:S.C.Su 2009/04/18
+% footnote:S.C.Su 2009
 %
 %
 % There are only one loop in this code dealing with 1D IMF.

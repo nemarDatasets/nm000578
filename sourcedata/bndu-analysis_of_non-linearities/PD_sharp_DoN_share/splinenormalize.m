@@ -25,7 +25,7 @@
 %				of the dataset and the endpoints 
 %				were not controlled).
 %  Modified Karin Blank March 22, 2005
-%footnote: S.C.Su (2009/09/02)
+%footnote: S.C.Su (2009)
 %
 % There are two loops in this code ,it's dealing with IMF by IMF .
 % 0. set the default value about the  end-process methodtype

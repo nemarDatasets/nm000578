@@ -28,7 +28,7 @@
 % Jelena Marshak (NASA GSFC)	July 16, 2004 Modified
 %	(Replaced '&&' by '&' in zero-crossing calculation section.)
 %	(Corrected zero-crossing calculation.)
-% footnote:S.C.Su 2009/05/14
+% footnote:S.C.Su 2009
 % 
 %1.checking point by point----loop start 
 %    ----- Find local maximum 

@@ -68,13 +68,13 @@
 %      of 'ifmethod' is 'hilbert'
 %   3. the extra necessary spline normalization when using 'quad' ifmethod
 %      is changed from splinenormalize to hermitenormalize
-%Sheng-Chung.Su 2009/09/10
+%Sheng-Chung.Su 2009
 %   1.rename and integrate all the mfile functions 
 %   2.reset default Normalize---spline(splinenormalize.m
 %     reset default IF       ---Improved Hilbert(FAimpHilbert.m)
 %     reset default nfilter  ---5(5 point median filter)
 %
-%footnote: S.C.Su (2009/09/01)
+%footnote: S.C.Su (2009)
 %0.Initial the parameters and default settings
 %1.Normalize the data by specific method
 %2.Calculate the [f,a] by specific method
@@ -123,7 +123,7 @@ function [f,a] = fa(data,dt,ifmethod,normmethod,nfilter)
   odata = data;   %keep copy of original data KBB
 
 %1.Normalize the data by specific method
-%2009/10/14 Norden E Huang decided to operate normalize procedure 3 times in fa.m
+%2009 Norden E Huang decided to operate normalize procedure 3 times in fa.m
   %----- Normalize data if requested    
   if isequal(normmethod, 'block')
       [data1,na1]=blocknormalize(data);

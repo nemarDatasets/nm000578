@@ -22,7 +22,7 @@
 
 %written by 
 % Xianyao Chen     Sep. 20 created following the splinenormalize.m
-%footnote: S.C.Su (2009/09/02)
+%footnote: S.C.Su (2009)
 %
 % There are two loops in this code ,it's dealing with IMF by IMF .
 % 0. set the default value about the  end-process methodtype

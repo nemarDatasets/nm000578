@@ -258,7 +258,7 @@ def s154():
     wjson(os.path.join(OUT, "participants.json"), {"diagnosis": {"Description": "release README: a patient with Parkinson's disease"}})
     rec = "'Analysis of non-linearities' (https://data.mrc.ox.ac.uk/data-set/analysis_of_non-linearities)"
     wjson(os.path.join(OUT, "dataset_description.json"), {
-        "Name": "Example raw STN LFP OFF and ON levodopa (Yeh et al. 2020, MRC BNDU 'Analysis of non-linearities')",
+        "Name": "Analysis of non-linearities in local field potential oscillations",
         "BIDSVersion": "1.10.0", "DatasetType": "raw", "License": "CC-BY-SA-4.0", "Authors": ["Yeh, C.-H."],
         "HowToAcknowledge": "Cite Yeh C-H et al. 2020, Clin Neurophysiol 131:2086 and the MRC BNDU record 'Analysis of non-linearities' (University of Oxford, 2020).",
         "ReferencesAndLinks": ["https://data.mrc.ox.ac.uk/data-set/analysis_of_non-linearities"],

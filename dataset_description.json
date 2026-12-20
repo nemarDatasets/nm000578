@@ -1,5 +1,5 @@
 {
-  "Name": "Example raw STN LFP OFF and ON levodopa (Yeh et al. 2020; MRC BNDU)",
+  "Name": "Analysis of non-linearities in local field potential oscillations",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-SA-4.0",
@@ -19,11 +19,11 @@
   ],
   "GeneratedBy": [
     {
-      "Name": "kmrc1022_conv_mrc.py",
-      "Description": "Text columns to BrainVision float32 (exact at the release's printed precision); release zip in sourcedata/."
+      "Name": "convert_mrc_stnlfp.py",
+      "Description": "Neutral CLI conversion of the unpacked MRC BNDU source files OFFx.txt and ONx.txt to BrainVision float32; the complete unpacked release is retained in sourcedata/bndu-analysis_of_non-linearities/."
     }
   ],
-  "Version": "1.0.3",
+  "Version": "1.0.4",
   "EthicsApprovals": [
     "Local ethics committee at the Charité, University Medicine Berlin, Campus Virchow, Berlin, Germany; written informed consent from all participants (Yeh et al. 2020, PMC7115847)."
   ]

@@ -1,9 +1,6 @@
-"""Shared helpers for batch-3 W3 Dryad conversions (run inside Voyager Jobs)."""
+"""Shared helpers for reproducible BIDS conversion jobs."""
 import csv, hashlib, json, os, re
 import numpy as np
-
-R = os.environ.get("R", "/voyager/ceph/groups/sdp190/bpinto/ieeg-nemar-20261005")
-
 
 def wtsv(p, header, rows):
     os.makedirs(os.path.dirname(p) or ".", exist_ok=True)

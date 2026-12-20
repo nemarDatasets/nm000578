@@ -1,32 +1,30 @@
-"""kmrc1022 (convert-kaggle-mrc-20261022-r2; Bruno 2026-10-22 13:36 CEST 'push everything to nemar private ASAP'): MRC BNDU -> PRIVATE BIDS-iEEG.
+"""MRC BNDU source to BIDS-iEEG conversion utility.
 
-  nfb  : d3-mrc-neurofeedback (He, Brown, Tan; doi:10.60964/bndu-4jde-7j28; CC BY-SA 4.0). FieldTrip structs strCali / strPinch /
+  nfb  : MRC BNDU neurofeedback release (He, Brown, Tan; doi:10.60964/bndu-4jde-7j28; CC BY-SA 4.0). FieldTrip structs strCali / strPinch /
          strTrial per hemisphere-session file P<k><L|R>[day]. Authors' processed signals (bipolar LFP, 0.5-100 Hz band-pass,
          49-50 Hz band-stop; EEG, EMG, accelerometer, force), 2048 Hz. Trials of one file are written in trial order into one
          epoched run (Trial: 80 x 8 s, Pinch: 80 x 6 s); Cali = one segment per calibration (discontinuous if several).
          float64 -> float32 BrainVision (read back == float32 cast of the release, checked per run); the release .mat files
          are kept unchanged in sourcedata/ (only the MAT text-header creation day set to 01) so nothing is lost. DERIVATIVE.
-  s154 : s500-specialist-154 (Yeh et al. 2020; MRC BNDU 'analysis_of_non-linearities'; CC BY-SA 4.0): OFFx.txt / ONx.txt, raw
+  s154 : MRC BNDU analysis-of-non-linearities release (Yeh et al. 2020; CC BY-SA 4.0): OFFx.txt / ONx.txt, raw
          bipolar STN LFP of one PD patient OFF and ON levodopa, 1 kHz, 6 channels, units not stated. Values written as float32
          (every text value equals its float32 value printed at the release precision, checked); release zip kept in sourcedata/.
-Usage: python kmrc1022_conv_mrc.py nfb|s154 <out_tree>
+Usage: DATA_ROOT=<PATH_TO_DATA> python convert_mrc_stnlfp.py s154 <out_tree>
 """
 import glob, hashlib, io, json, os, re, shutil, sys, zipfile
 
 import numpy as np
 import scipy.io as sio
 
-R = "/voyager/ceph/groups/sdp190/bpinto/ieeg-nemar-20261005"
-sys.path.insert(0, f"{R}/harness")
+R = os.environ.get("DATA_ROOT", "<PATH_TO_DATA>")
+sys.path.insert(0, os.path.join(R, "harness"))
 from b3w3_common import wjson, wtsv, write_vhdr, scrub_mat_header, add_electrodes_na  # noqa: E402
 import mne  # noqa: E402
 
 mne.set_log_level("ERROR")
 MODE, OUT = sys.argv[1], sys.argv[2]
 COLS = ["name", "type", "units", "low_cutoff", "high_cutoff", "sampling_frequency", "reference", "group", "status", "status_description", "description"]
-PRIV = ("Private NEMAR copy of the MRC BNDU Data Sharing Platform (University of Oxford) record {rec}; do not publish. The record is "
-        "released under CC BY-SA 4.0 behind the platform's login and download form; this copy was deposited as a PRIVATE, "
-        "never-published NEMAR dataset by decision of Bruno Aristimunha (October 2026: \"push everything to nemar private\").")
+PRIV = "MRC BNDU source record {rec}; released under CC BY-SA 4.0."
 
 
 def md5(p):
@@ -59,7 +57,7 @@ def nfb_type(n):
 
 
 def nfb():
-    X = f"{R}/work/d3-mrc-neurofeedback/extracted"
+    X = os.path.join(R, "source", "neurofeedback", "extracted")
     sets = {"Cali": ("calibration", "strCali", glob.glob(f"{X}/LFP_NFB_eLife-Data-Cali/Cali/P*.mat")),
             "Pinch": ("pinch", "strPinch", glob.glob(f"{X}/LFP_NFB_eLife-Data-Pinch/Pinch/P*.mat")),
             "Trial": ("neurofeedback", "strTrial", glob.glob(f"{X}/LFP_NFB_eLife-Data-Trial_1/Trial_1/P*.mat") + glob.glob(f"{X}/LFP_NFB_eLife-Data-Trial_2/Trial_2/P*.mat"))}
@@ -84,7 +82,7 @@ def nfb():
                 for t in trials:
                     np.ascontiguousarray(t.T.astype("<f4")).tofile(o)
             write_vhdr(os.path.join(D, stem), nch, fs, labels, ["n/a"] * nch,
-                       comment=f"kmrc1022_conv_mrc.py: MRC BNDU neurofeedback {folder}/{os.path.basename(f)} {var}.trial concatenated in trial order, float32")
+                       comment=f"convert_mrc_stnlfp.py: MRC BNDU neurofeedback {folder}/{os.path.basename(f)} {var}.trial concatenated in trial order, float32")
             back = np.fromfile(os.path.join(D, stem + ".eeg"), dtype="<f4").reshape(-1, nch)
             p = 0; rt = True; maxrel = 0.0
             for t in trials:
@@ -158,18 +156,18 @@ def nfb():
     hrs = sum(r["dur_s"] for r in recs) / 3600
     rec = "doi:10.60964/bndu-4jde-7j28 (https://data.mrc.ox.ac.uk/data-set/lfps-and-eegs-patients-parkinsons-disease-during-neurofeedback-training)"
     wjson(os.path.join(OUT, "dataset_description.json"), {
-        "Name": "LFPs and EEGs from patients with Parkinson's disease during neurofeedback training (He, Brown, Tan; MRC BNDU) - private NEMAR copy, derivative",
+        "Name": "LFPs and EEGs from patients with Parkinson's disease during neurofeedback training (He, Brown, Tan; MRC BNDU) - derivative",
         "BIDSVersion": "1.10.0", "DatasetType": "derivative", "License": "CC-BY-SA-4.0",
         "Authors": ["He, S.", "Brown, P.", "Tan, H."],
         "HowToAcknowledge": "Cite He S, Brown P, Tan H. LFPs and EEGs from patients with Parkinson's disease during neurofeedback training. University of Oxford, 2024. doi:10.60964/bndu-4jde-7j28; and He S et al. Subthalamic beta-targeted neurofeedback speeds up movement initiation but increases tremor in Parkinsonian patients. eLife 2020;9:e60979.",
         "ReferencesAndLinks": ["https://doi.org/10.60964/bndu-4jde-7j28", "https://doi.org/10.7554/eLife.60979"],
         "SourceDatasets": [{"DOI": "doi:10.60964/bndu-4jde-7j28", "URL": "https://data.mrc.ox.ac.uk/data-set/lfps-and-eegs-patients-parkinsons-disease-during-neurofeedback-training"}],
         "GeneratedBy": [{"Name": "Authors' processing", "Description": "Bipolar re-referencing; band-pass 0.5-100 Hz, band-stop 49-50 Hz (EEG/LFP); force low-pass 20 Hz; EMG/accelerometer high-pass 0.5 Hz; epoching into trials (release Description.txt)."},
-                        {"Name": "kmrc1022_conv_mrc.py", "Description": "Trials concatenated per file into BrainVision float32 runs; original .mat files kept in sourcedata/. Code in code/."}]})
+                        {"Name": "convert_mrc_stnlfp.py", "Description": "Trials concatenated per file into BrainVision float32 runs; original .mat files kept in sourcedata/. Code in code/."}]})
     ntask = {}
     for r_ in recs:
         t = r_["stem"].split("_")[1]; ntask[t] = ntask.get(t, 0) + 1
-    open(os.path.join(OUT, "README"), "w").write(f"""# LFPs and EEGs from Parkinson's disease patients during STN beta neurofeedback (MRC BNDU) - PRIVATE NEMAR COPY, DERIVATIVE
+    open(os.path.join(OUT, "README"), "w").write(f"""# LFPs and EEGs from Parkinson's disease patients during STN beta neurofeedback (MRC BNDU) - DERIVATIVE
 
 {PRIV.format(rec=rec)}
 
@@ -207,7 +205,7 @@ continuous recording of a whole session.
 
 # ------------------------------------------------------------------------------------------------ s154
 def s154():
-    Z = f"{R}/work/open500/s500-specialist-154/files/PD_sharp_DoN_share.zip"
+    Z = os.path.join(R, "source", "PD_sharp_DoN_share.zip")
     z = zipfile.ZipFile(Z)
     sub = "sub-01"; D = os.path.join(OUT, sub, "ieeg"); os.makedirs(D, exist_ok=True)
     recs = []
@@ -223,7 +221,7 @@ def s154():
         ents = f"{sub}_task-lfp_acq-med{cond}"
         stem = ents + "_ieeg"
         np.ascontiguousarray(x.T.astype("<f4")).tofile(os.path.join(D, stem + ".eeg"))
-        write_vhdr(os.path.join(D, stem), nch, fs, labels, ["n/a"] * nch, comment=f"kmrc1022_conv_mrc.py: {fn} of PD_sharp_DoN_share.zip, float32 (units not stated)")
+        write_vhdr(os.path.join(D, stem), nch, fs, labels, ["n/a"] * nch, comment=f"convert_mrc_stnlfp.py: {fn} from the MRC BNDU release, float32 (units not stated)")
         back = np.fromfile(os.path.join(D, stem + ".eeg"), dtype="<f4").reshape(-1, nch).T
         # text-precision round trip: every non-empty token == float32 value printed with the token's decimals
         bad = 0; empty = 0
@@ -260,14 +258,14 @@ def s154():
     wjson(os.path.join(OUT, "participants.json"), {"diagnosis": {"Description": "release README: a patient with Parkinson's disease"}})
     rec = "'Analysis of non-linearities' (https://data.mrc.ox.ac.uk/data-set/analysis_of_non-linearities)"
     wjson(os.path.join(OUT, "dataset_description.json"), {
-        "Name": "Example raw STN LFP OFF and ON levodopa (Yeh et al. 2020, MRC BNDU 'Analysis of non-linearities') - private NEMAR copy",
+        "Name": "Example raw STN LFP OFF and ON levodopa (Yeh et al. 2020, MRC BNDU 'Analysis of non-linearities')",
         "BIDSVersion": "1.10.0", "DatasetType": "raw", "License": "CC-BY-SA-4.0", "Authors": ["Yeh, C.-H."],
         "HowToAcknowledge": "Cite Yeh C-H et al. 2020, Clin Neurophysiol 131:2086 and the MRC BNDU record 'Analysis of non-linearities' (University of Oxford, 2020).",
         "ReferencesAndLinks": ["https://data.mrc.ox.ac.uk/data-set/analysis_of_non-linearities"],
         "SourceDatasets": [{"URL": "https://data.mrc.ox.ac.uk/data-set/analysis_of_non-linearities", "Version": "PD_sharp_DoN_share.zip 7,538,929 B sha256 1c9e8955842747b0c35af19c8568441edb281f340acbf52821a118bf8efa14e0"}],
-        "GeneratedBy": [{"Name": "kmrc1022_conv_mrc.py", "Description": "Text columns to BrainVision float32 (exact at the release's printed precision); release zip in sourcedata/."}]})
+        "GeneratedBy": [{"Name": "convert_mrc_stnlfp.py", "Description": "Text columns to BrainVision float32 (exact at the release's printed precision); unpacked release retained in sourcedata/."}]})
     hrs = sum(r["dur_s"] for r in recs) / 3600
-    open(os.path.join(OUT, "README"), "w").write(f"""# Example raw STN LFP OFF and ON levodopa (Yeh et al. 2020; MRC BNDU) - PRIVATE NEMAR COPY
+    open(os.path.join(OUT, "README"), "w").write(f"""# Example raw STN LFP OFF and ON levodopa (Yeh et al. 2020; MRC BNDU)
 
 {PRIV.format(rec=rec)}
 

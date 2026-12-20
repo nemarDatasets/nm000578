@@ -1,35 +1,77 @@
-# Example raw STN LFP OFF and ON levodopa (Yeh et al. 2020; MRC BNDU)
+# Analysis of non-linearities in local field potential oscillations
 
-NEMAR BIDS release of the MRC BNDU Data Sharing Platform (University of Oxford) record 'Analysis of non-linearities' (https://data.mrc.ox.ac.uk/data-set/analysis_of_non-linearities). The record is released under CC BY-SA 4.0 behind the platform's login and download form.
+NEMAR BIDS release of the MRC BNDU Data Sharing Platform (University of Oxford) record “Analysis of non-linearities” (https://data.mrc.ox.ac.uk/data-set/analysis_of_non-linearities), registered as “Analysis of non-linearities in local field potential oscillations”. The source record and this deposit use CC-BY-SA-4.0.
+
 ## Citation and contact
 
-Yeh, C.-H.. "Example raw STN LFP OFF and ON levodopa (Yeh et al. 2020; MRC BNDU)". https://data.mrc.ox.ac.uk/data-set/analysis_of_non-linearities. This deposit is a signal-identical BIDS conversion of that release.
+Yeh, C.-H. “Analysis of non-linearities in local field potential oscillations”. https://data.mrc.ox.ac.uk/data-set/analysis_of_non-linearities. This deposit is a signal-identical BIDS conversion of the release.
 
 ## Source
-- MRC BNDU Data Sharing Platform, 'Analysis of non-linearities' (https://data.mrc.ox.ac.uk/data-set/analysis_of_non-linearities). Author: Chien-Hung Yeh; copyright University of Oxford 2020;
-  licence CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/legalcode.txt), as stated in the release README.
-- Publication: Yeh C-H et al. Clin Neurophysiol 2020;131:2086 (analysis of beta-band non-linearities, sharpness and DoNgap).
-- The release is a MATLAB code package with two example data files: "OFFx.txt and ONx.txt: example real raw local field
-  potentials (LFPs) from deep brain stimulation electrodes in the subthalamic nucleus in a patient with Parkinson's OFF and ON
-  their levodopa medication" (release README).
+
+- MRC BNDU Data Sharing Platform, “Analysis of non-linearities” (https://data.mrc.ox.ac.uk/data-set/analysis_of_non-linearities). Author: Chien-Hung Yeh; copyright University of Oxford 2020; license CC-BY-SA-4.0 (https://creativecommons.org/licenses/by-sa/4.0/legalcode.txt), as stated in the release README.
+- Publication: Yeh C.-H. et al. Clin Neurophysiol 2020;131:2086 (analysis of beta-band non-linearities, sharpness and DoNgap).
+- The release is a MATLAB code package with two example data files: “OFFx.txt” and “ONx.txt”, example real raw local field potentials from deep brain stimulation electrodes in the subthalamic nucleus in a patient with Parkinson’s disease OFF and ON levodopa medication.
+- Source archive checksum: `PD_sharp_DoN_share.zip`, 7,538,929 bytes, `sha256: 1c9e8955842747b0c35af19c8568441edb281f340acbf52821a118bf8efa14e0`. The archive wrapper was unpacked in place; its contents are retained below.
 
 ## Contents
-- One patient (`sub-01`), two continuous recordings (`acq-medoff`, `acq-medon`), 6 bipolar STN channels (rstn01, rstn12,
-  rstn23, lstn01, lstn12, lstn23), 1000 Hz, 385.1 s in total (0.1070 h). Units are not stated in the release
-  (`n/a`).
-- Values written as float32; each value printed with the release's number of decimals equals the release text (checked for
-  every cell). The first row of ONx.txt has an empty rstn01 cell, written as NaN (noted in events.tsv).
-- `sourcedata/bndu-analysis_of_non-linearities/PD_sharp_DoN_share.zip`: the release, unchanged (code + text files).
+
+- One participant (`sub-01`), zero sessions, and two continuous BrainVision iEEG recordings: `sub-01_task-lfp_acq-medoff_ieeg.*` (196.425 s) and `sub-01_task-lfp_acq-medon_ieeg.*` (188.716 s), 385.1 s / 0.1070 h total.
+- Each recording has six DBS channels: `rstn01`, `rstn12`, `rstn23`, `lstn01`, `lstn12`, `lstn23`; sampling rate is 1000 Hz. Units are not stated in the source release.
+- Values are written as float32; each value printed with the release’s number of decimals equals the release text. The first row of `ONx.txt` has an empty `rstn01` cell, written as NaN and documented in events.
 
 ## Ethics
 
-Local ethics committee at the Charité, University Medicine Berlin, Campus Virchow, Berlin, Germany; written informed consent from all participants (Yeh et al. 2020, PMC7115847).
+Local ethics committee at the Charité, University Medicine Berlin, Campus Virchow, Berlin, Germany; written informed consent from all participants (Yeh et al. 2020, [PMC7115847](https://pmc.ncbi.nlm.nih.gov/articles/PMC7115847/)).
 
-## Licence and ethics status (2026-12-02)
+## License
 
-- Licence recorded for this deposit: CC-BY-SA-4.0. Where the source record states no licence, reuse only under the source record's terms until the authors confirm a licence (not yet confirmed for this deposit).
-- Ethics approvals recorded in dataset_description.json: Local ethics committee at the Charité, University Medicine Berlin, Campus Virchow, Berlin, Germany; written informed consent from all participants (Yeh et al. 2020, PMC7115847)..
+This deposit is licensed `CC-BY-SA-4.0`, matching the Oxford source record and the official `LICENSE` file.
 
-## At a glance
+## Privacy and identifier inspection
 
-- 1 participant(s); task(s): lfp (conversion is signal-identical; details in Conversion below).
+All unpacked files under `sourcedata/bndu-analysis_of_non-linearities/` were inspected, including the compiled `emd.mexw64` binary using printable-string inspection and all `.m`, `.p`, `.txt` files by text scan. The source contains the declared author and third-party software-contributor names, email addresses in an upstream code comment, copyright/license text, and historical software-comment dates; these are source provenance, not participant identifiers. No participant names, emails, local machine paths, or fine-grained acquisition timestamps were found in the release data or compiled binary. No source files were deleted or modified.
+
+## Directory layout
+
+```text
+LICENSE
+dataset_description.json
+participants.tsv
+participants.json
+task-lfp_events.json
+CHANGES
+README
+code/
+  PATHS.md
+  README.md
+  b3w3_common.py
+  conversion_report.json
+  convert_mrc_stnlfp.py
+  summary.json
+sourcedata/bndu-analysis_of_non-linearities/
+  PD_sharp_DoN_share/
+    Esharp.m
+    FAquadrature.m
+    OFFx.txt
+    ONx.txt
+    SharpDoNdyn.m
+    emax.m
+    emd.mexw64
+    fa.m
+    feemd.p
+    findcriticalpoints.m
+    findpt.m
+    gapcdn.p
+    max_win.p
+    medianfilter.m
+    pchipnormalize.m
+    read me DON and Sharpness.txt
+    rfaz.m
+    splinenormalize.m
+sub-01/ieeg/
+  sub-01_space-Other_coordsystem.json
+  sub-01_space-Other_electrodes.json
+  sub-01_space-Other_electrodes.tsv
+  sub-01_task-lfp_acq-medoff_*
+  sub-01_task-lfp_acq-medon_*
+```

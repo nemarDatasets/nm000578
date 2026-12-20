@@ -156,7 +156,7 @@ def nfb():
     hrs = sum(r["dur_s"] for r in recs) / 3600
     rec = "doi:10.60964/bndu-4jde-7j28 (https://data.mrc.ox.ac.uk/data-set/lfps-and-eegs-patients-parkinsons-disease-during-neurofeedback-training)"
     wjson(os.path.join(OUT, "dataset_description.json"), {
-        "Name": "LFPs and EEGs from patients with Parkinson's disease during neurofeedback training (He, Brown, Tan; MRC BNDU) - derivative",
+        "Name": "Analysis of non-linearities in local field potential oscillations",
         "BIDSVersion": "1.10.0", "DatasetType": "derivative", "License": "CC-BY-SA-4.0",
         "Authors": ["He, S.", "Brown, P.", "Tan, H."],
         "HowToAcknowledge": "Cite He S, Brown P, Tan H. LFPs and EEGs from patients with Parkinson's disease during neurofeedback training. University of Oxford, 2024. doi:10.60964/bndu-4jde-7j28; and He S et al. Subthalamic beta-targeted neurofeedback speeds up movement initiation but increases tremor in Parkinsonian patients. eLife 2020;9:e60979.",

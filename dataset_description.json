@@ -4,7 +4,7 @@
   "DatasetType": "raw",
   "License": "CC-BY-SA-4.0",
   "Authors": [
-    "Yeh, C.-H."
+    "Yeh CH"
   ],
   "HowToAcknowledge": "Cite Yeh C-H et al. 2020, Clin Neurophysiol 131:2086 and the MRC BNDU record 'Analysis of non-linearities' (University of Oxford, 2020).",
   "ReferencesAndLinks": [
@@ -23,8 +23,8 @@
       "Description": "Neutral CLI conversion of the unpacked MRC BNDU source files OFFx.txt and ONx.txt to BrainVision float32; the complete unpacked release is retained in sourcedata/bndu-analysis_of_non-linearities/."
     }
   ],
-  "Version": "1.0.4",
+  "Version": "1.0.5",
   "EthicsApprovals": [
-    "Local ethics committee at the Charité, University Medicine Berlin, Campus Virchow, Berlin, Germany; written informed consent from all participants (Yeh et al. 2020, PMC7115847)."
+    "All experimental protocols were approved by the local ethics committee (at the Charité, University Medicine Berlin, Campus Virchow, Berlin, Germany) and all participants gave their written informed consent."
   ]
 }

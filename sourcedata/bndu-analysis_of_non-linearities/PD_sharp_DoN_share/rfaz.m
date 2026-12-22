@@ -19,7 +19,7 @@ function [f,a]=rfaz(data,dt)
 %      Kenneth Arnold (NASA GSFC)	Summer 2003, Modified
 %
 % Dr. Xianyao Chen
-% First Institute of Oceanography, chenxy@fio.org.cn
+% First Institute of Oceanography, [email removed]
 % April 19, 2010
 
 %----- Get dimensions

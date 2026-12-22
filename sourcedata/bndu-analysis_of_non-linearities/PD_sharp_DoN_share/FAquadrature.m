@@ -79,7 +79,7 @@ f=instfreq;
 %  N. E Huang (2008),NCU hht class lecture 
 %  6 Instantaneous Frequency.ppt
 %
-% code writer: Karin Blank (karin.blank@nasa.gov) for Norden Huang (5/6/05),code originally from nfame.m
+% code writer: Karin Blank ([email removed]) for Norden Huang (5/6/05),code originally from nfame.m
 % footnote:S.C.Su 2009
 %
 % There are only one loop in this code dealing with 1D IMF.
@@ -166,7 +166,7 @@ end
 %  N. E Huang (2008),NCU hht class lecture 
 %  6 Instantaneous Frequency.ppt
 %
-% code writer: Karin Blank (karin.blank@nasa.gov) for Norden Huang (5/6/05)
+% code writer: Karin Blank ([email removed]) for Norden Huang (5/6/05)
 % footnote:S.C.Su 2009
 %
 %

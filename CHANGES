@@ -1,21 +1,24 @@
+1.0.5	2026-12-22
+	- Redacted contributor emails in two MATLAB files and documented the limits of compiled-code inspection. Quoted the study approval from section 2.1 of the associated paper. Updated the creator credit and CC-BY-SA-4.0 license text. Added NeuralReport metadata and timeline checks for both recordings.
+
 1.0.4	2026-12-20
-  - Unpacked PD_sharp_DoN_share.zip in place under sourcedata/ while retaining every source file, including compiled code.
-  - Renamed the registered dataset Name to “Analysis of non-linearities in local field potential oscillations” and bumped the dataset version.
-  - Added complete unpacked-source inventory and privacy/identifier inspection evidence; no participant identifiers or machine paths were found.
-  - Wrote the official byte-exact CC-BY-SA-4.0 LICENSE and sanitized code documentation and conversion code.
+	- Unpacked PD_sharp_DoN_share.zip in place under sourcedata/ while retaining every source file, including compiled code.
+	- Renamed the registered dataset Name to “Analysis of non-linearities in local field potential oscillations” and bumped the dataset version.
+	- Added complete unpacked-source inventory and privacy/identifier inspection evidence; no participant identifiers or machine paths were found.
+	- Wrote the official byte-exact CC-BY-SA-4.0 LICENSE and sanitized code documentation and conversion code.
 
 1.0.3	2026-12-06
-  - events.json: column descriptions added (enrich_events).
+	- events.json: column descriptions added (enrich_events).
 
 1.0.2	2026-12-02
-  - Enrichment: Name "Subthalamic nucleus local field potentials off and on levodopa in Parkinson's disease" -> author title.
-  - Enrichment: README citation section.
-  - Enrichment: README licence/ethics status.
-  - Enrichment: README at-a-glance.
-  - Version in dataset_description.json set to 1.0.2 (was 1.0.1).
+	- Enrichment: Name "Subthalamic nucleus local field potentials off and on levodopa in Parkinson's disease" -> author title.
+	- Enrichment: README citation section.
+	- Enrichment: README licence/ethics status.
+	- Enrichment: README at-a-glance.
+	- Version in dataset_description.json set to 1.0.2 (was 1.0.1).
 
 1.0.1	2026-11-25
-  - Add verified Charité Berlin ethics approval (PMC7115847), clean Name, and add BIDS validation workflows.
+	- Add verified Charité Berlin ethics approval (PMC7115847), clean Name, and add BIDS validation workflows.
 
 1.0.0	2026-10-22
-  - Initial raw BIDS conversion of the MRC BNDU OFF/ON STN LFP examples.
+	- Initial raw BIDS conversion of the MRC BNDU OFF/ON STN LFP examples.

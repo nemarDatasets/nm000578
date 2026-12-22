@@ -1,10 +1,10 @@
 # Analysis of non-linearities in local field potential oscillations
 
-NEMAR BIDS release of the MRC BNDU Data Sharing Platform (University of Oxford) record “Analysis of non-linearities” (https://data.mrc.ox.ac.uk/data-set/analysis_of_non-linearities), registered as “Analysis of non-linearities in local field potential oscillations”. The source record and this deposit use CC-BY-SA-4.0.
+This raw BIDS dataset contains two subthalamic local field potential recordings from one participant, off and on levodopa. Both examples come from the MRC BNDU Data Sharing Platform (University of Oxford) record “Analysis of non-linearities” (https://data.mrc.ox.ac.uk/data-set/analysis_of_non-linearities), registered as “Analysis of non-linearities in local field potential oscillations”. The source record and this deposit use CC-BY-SA-4.0.
 
 ## Citation and contact
 
-Yeh, C.-H. “Analysis of non-linearities in local field potential oscillations”. https://data.mrc.ox.ac.uk/data-set/analysis_of_non-linearities. This deposit is a signal-identical BIDS conversion of the release.
+Yeh, C.-H. “Analysis of non-linearities in local field potential oscillations”. https://data.mrc.ox.ac.uk/data-set/analysis_of_non-linearities. This BIDS conversion stores the source tables as 32-bit floating-point signals.
 
 ## Source
 
@@ -21,7 +21,9 @@ Yeh, C.-H. “Analysis of non-linearities in local field potential oscillations�
 
 ## Ethics
 
-Local ethics committee at the Charité, University Medicine Berlin, Campus Virchow, Berlin, Germany; written informed consent from all participants (Yeh et al. 2020, [PMC7115847](https://pmc.ncbi.nlm.nih.gov/articles/PMC7115847/)).
+Yeh et al. report the following approval in [section 2.1 of the associated paper](https://pmc.ncbi.nlm.nih.gov/articles/PMC7115847/).
+
+> All experimental protocols were approved by the local ethics committee (at the Charité, University Medicine Berlin, Campus Virchow, Berlin, Germany) and all participants gave their written informed consent.
 
 ## License
 
@@ -29,7 +31,13 @@ This deposit is licensed `CC-BY-SA-4.0`, matching the Oxford source record and t
 
 ## Privacy and identifier inspection
 
-All unpacked files under `sourcedata/bndu-analysis_of_non-linearities/` were inspected, including the compiled `emd.mexw64` binary using printable-string inspection and all `.m`, `.p`, `.txt` files by text scan. The source contains the declared author and third-party software-contributor names, email addresses in an upstream code comment, copyright/license text, and historical software-comment dates; these are source provenance, not participant identifiers. No participant names, emails, local machine paths, or fine-grained acquisition timestamps were found in the release data or compiled binary. No source files were deleted or modified.
+The source archive was unpacked. Three contributor email addresses were removed from comments in FAquadrature.m and rfaz.m. Source attribution is retained. The package includes compiled MATLAB code (emd.mexw64 and three .p files). Inspection of printable strings cannot establish what compiled code does or rule out embedded identifiers. Earlier commits also retain the original archive.
+
+The task label lfp identifies the example recordings. The source describes medication state, with medoff for OFFx.txt and medon for ONx.txt. It does not specify a behavioral task for these two examples.
+
+## Quality control
+
+NeuralReport loaded both recordings for metadata and timeline checks. This check did not test signal quality. NeuralReport counts five timeline entries under its internal Ieeg and Stimulus categories. The BIDS event tables have three rows, two medication intervals and one flag for the missing value at the start of ONx.txt. Use the event tables for the study annotations.
 
 ## Directory layout
 
@@ -41,6 +49,11 @@ participants.json
 task-lfp_events.json
 CHANGES
 README
+derivatives/neuralreport/
+  README.md
+  dataset_description.json
+  report.html
+  summary.json
 code/
   PATHS.md
   README.md

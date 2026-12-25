@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "enriched",
   "title": "Analysis of non-linearities in local field potential oscillations",
-  "description": "Two example subthalamic nucleus local field potential recordings from a single patient with Parkinson's disease, acquired OFF and ON levodopa medication. Signals from six DBS channels (right and left bipolar contacts) were sampled at 1000 Hz and converted to BIDS iEEG format. The source release does not state measurement units. The data come from the MRC BNDU Data Sharing Platform release accompanying work on beta-band non-linearities, waveform sharpness and DoNgap analysis (Yeh et al. 2020, Clin Neurophysiol 131:2086).",
-  "methods_description": "Continuous subthalamic LFP recordings from DBS electrodes were taken from the source text files (OFFx.txt, ONx.txt), sampled at 1000 Hz across six bipolar channels (rstn01, rstn12, rstn23, lstn01, lstn12, lstn23), and written as BrainVision float32 files with medication-state events. The first row of ONx.txt has an empty rstn01 cell, which was written as NaN and flagged with an additional event in the ON-medication events table.",
+  "description": "This dataset provides two example subthalamic nucleus local field potential recordings from a single Parkinson's disease patient, acquired off and on levodopa medication. Recordings come from deep brain stimulation electrodes (six bipolar channels, 1000 Hz) and were converted to BIDS iEEG format from the MRC BNDU Data Sharing Platform release. They accompany work on non-linearities in beta-band oscillations, including waveform sharpness and the DoNgap measure.",
+  "methods_description": "Continuous subthalamic LFP recordings were obtained from DBS electrodes in a patient with Parkinson's disease, off and on levodopa, at a 1000 Hz sampling rate across six channels (right and left STN, bipolar contacts 01, 12, 23). Source text tables were converted to BrainVision float32 format.",
   "license": "CC-BY-SA-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -15,27 +15,23 @@
       "term": "local field potential"
     },
     {
+      "term": "iEEG"
+    },
+    {
       "term": "Subthalamic Nucleus",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D020531"
+      "subject_scheme": "MeSH"
     },
     {
       "term": "Parkinson Disease",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D010300"
+      "subject_scheme": "MeSH"
     },
     {
       "term": "Deep Brain Stimulation",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D046690"
+      "subject_scheme": "MeSH"
     },
     {
       "term": "Levodopa",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D007980"
-    },
-    {
-      "term": "iEEG"
+      "subject_scheme": "MeSH"
     },
     {
       "term": "beta oscillations"
@@ -44,7 +40,7 @@
       "term": "non-linearity"
     },
     {
-      "term": "waveform sharpness"
+      "term": "DoNgap"
     }
   ],
   "related_identifiers": [
@@ -71,16 +67,12 @@
     ".eeg",
     ".html",
     ".json",
-    ".m",
     ".md",
-    ".mexw64",
-    ".p",
     ".py",
     ".tsv",
-    ".txt",
     ".vhdr",
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "5be9fb81d42788e67418e76c28e305f1362dfca612ed371f9f6dd62690a98995"
+  "source_hash": "810785c4bdde2dcbf83bbc537e88de702551758a876343eb67e4ca5ee40ca870"
 }

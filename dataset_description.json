@@ -23,7 +23,7 @@
       "Description": "Converted the six signal columns in OFFx.txt and ONx.txt to multiplexed BrainVision float32. The source package is available separately from Oxford."
     }
   ],
-  "Version": "1.0.6",
+  "Version": "1.0.7",
   "EthicsApprovals": [
     "All experimental protocols were approved by the local ethics committee (at the Charité, University Medicine Berlin, Campus Virchow, Berlin, Germany) and all participants gave their written informed consent."
   ]

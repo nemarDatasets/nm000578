@@ -1,3 +1,6 @@
+1.0.7	2026-12-25
+	- Document checks of both BrainVision headers, markers and signal files. Distinguish the historical source files and their earlier versions from the current recordings.
+
 1.0.6	2026-12-25
 	- Document the BIDS directory layout for this revision.
 	- Document the Oxford archive checksum, recording checks and historical compiled files. Reconcile creator credit and add digitizer, reference and participant metadata.

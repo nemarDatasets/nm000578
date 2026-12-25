@@ -17,11 +17,13 @@ Both example tables were converted. The remaining 16 package files, the tables t
 
 The study recorded local field potentials while participants sat quietly. The six channels are adjacent bipolar contact pairs 01, 12 and 23 on right and left Medtronic 3389 leads. The study used a Texas Instruments INA 128 amplifier with a 1–250 Hz bandpass and a Cambridge Electronic Design 1401 digitizer at 1000 Hz. Both runs retain that rate. The source tables give no physical unit.
 
-The converter wrote multiplexed float32 samples without additional filtering. Reconstructing the samples from each historical text table reproduced the SHA-256 of the corresponding signal file. The empty first value in the ON table is stored as NaN. The event tables mark that gap and the two medication intervals.
+The converter wrote multiplexed float32 samples without additional filtering. The empty first value in the ON table is stored as NaN. The event tables mark that gap and the two medication intervals.
 
 ## Privacy and history
 
-The current tree contains two signal files with two BrainVision headers and two marker files. The earlier scan of the source ZIP could not inspect three MATLAB P-code files and one MEX binary. The archive and its unpacked contents occur in earlier commits. A printable string check of those four compiled files found no email addresses or user home paths. This check cannot exclude concealed content.
+The two BrainVision headers specify six channels sampled at 1000 Hz. Each marker file contains a single New Segment marker without a date or time. Neither header nor marker file includes a participant name or a recording date. The OFF and ON signal files contain 196,425 and 188,716 six-channel samples, respectively. Reconstructing the multiplexed float32 data from the historical tables reproduced both files byte for byte.
+
+The earlier screen could not inspect three MATLAB P-code files and one MEX binary inside the source ZIP. The ZIP and its 18 extracted files are present only in earlier commits. Those 19 paths account for 27 distinct Git blobs, including the archive pointer and earlier versions of the MATLAB scripts. A search of the four compiled files found no readable email addresses or user home paths. That search cannot exclude concealed content.
 
 ## Quality control
 

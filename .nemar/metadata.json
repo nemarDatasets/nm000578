@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "enriched",
   "title": "Analysis of non-linearities in local field potential oscillations",
-  "description": "This dataset provides two examples of subthalamic nucleus local field potential recordings from one participant with Parkinson's disease, acquired off and on levodopa. Signals were recorded at rest from bipolar contact pairs on bilateral Medtronic 3389 deep brain stimulation leads and converted to BIDS iEEG format with BrainVision files. The data support analysis of non-linearities in local field potential oscillations.",
-  "methods_description": "Local field potentials were recorded from one participant with Parkinson's disease while sitting quietly. Six bipolar channels (contact pairs 01, 12 and 23 on right and left Medtronic 3389 leads) were amplified with a Texas Instruments INA 128 amplifier (1-250 Hz bandpass) and digitized at 1000 Hz with a Cambridge Electronic Design 1401. The OFF and ON levodopa runs lasted 196.4 s and 188.7 s respectively.",
+  "description": "This dataset provides two examples of subthalamic local field potential recordings from a single participant with Parkinson's disease, acquired off and on levodopa medication. Recordings were made during quiet rest from bipolar contact pairs on bilateral Medtronic 3389 deep brain stimulation leads. It is a BIDS iEEG conversion of a subset of a University of Oxford MRC BNDU dataset on non-linearities in local field potential oscillations.",
+  "methods_description": "Local field potentials were recorded while the participant sat quietly, using six adjacent bipolar channels (contact pairs 01, 12, 23) on right and left Medtronic 3389 leads. Signals were acquired with a Texas Instruments INA 128 amplifier (1-250 Hz bandpass) and a Cambridge Electronic Design 1401 digitizer at 1000 Hz. Two continuous runs (OFF levodopa, 196.4 s; ON levodopa, 188.7 s) were converted to BrainVision float32 without additional filtering.",
   "license": "CC-BY-SA-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -14,12 +14,10 @@
       "term": "iEEG"
     },
     {
-      "term": "local field potential"
+      "term": "local field potentials"
     },
     {
-      "term": "Subthalamic Nucleus",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D013842"
+      "term": "subthalamic nucleus"
     },
     {
       "term": "Parkinson Disease",
@@ -71,5 +69,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "d269ecbd7a74a661810b54df79a6a1b81a5df670d38a4f13148852dfb553d5bc"
+  "source_hash": "e5bbde4d3d9dcf864dfa5159be62129971227d2622622e698ee68cd870bb208c"
 }

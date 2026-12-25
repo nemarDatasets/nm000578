@@ -1,5 +1,7 @@
 # Analysis of non-linearities in local field potential oscillations
 
+The original source files (sourcedata/) are not part of this NEMAR copy: they were removed on 2026-12-25. Statements below about sourcedata/ describe earlier versions.
+
 This raw BIDS dataset contains two subthalamic local field potential recordings from one participant, off and on levodopa. Both examples come from the MRC BNDU Data Sharing Platform (University of Oxford) record “Analysis of non-linearities” (https://data.mrc.ox.ac.uk/data-set/analysis_of_non-linearities), registered as “Analysis of non-linearities in local field potential oscillations”. The source record and this deposit use CC-BY-SA-4.0.
 
 ## Citation and contact

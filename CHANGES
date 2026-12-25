@@ -1,4 +1,5 @@
 1.0.5	2026-12-22
+  - 2026-12-25 NEMAR admin edit: removed sourcedata/ (original source files); no recording, channel or event file changed.
 	- Redacted contributor emails in two MATLAB files and documented the limits of compiled-code inspection. Quoted the study approval from section 2.1 of the associated paper. Updated the creator credit and CC-BY-SA-4.0 license text. Added NeuralReport metadata and timeline checks for both recordings.
 
 1.0.4	2026-12-20

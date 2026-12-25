@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "enriched",
   "title": "Analysis of non-linearities in local field potential oscillations",
-  "description": "This dataset provides two examples of subthalamic local field potential recordings from a single participant with Parkinson's disease, acquired off and on levodopa medication. Recordings were made during quiet rest from bipolar contact pairs on bilateral Medtronic 3389 deep brain stimulation leads. It is a BIDS iEEG conversion of a subset of a University of Oxford MRC BNDU dataset on non-linearities in local field potential oscillations.",
-  "methods_description": "Local field potentials were recorded while the participant sat quietly, using six adjacent bipolar channels (contact pairs 01, 12, 23) on right and left Medtronic 3389 leads. Signals were acquired with a Texas Instruments INA 128 amplifier (1-250 Hz bandpass) and a Cambridge Electronic Design 1401 digitizer at 1000 Hz. Two continuous runs (OFF levodopa, 196.4 s; ON levodopa, 188.7 s) were converted to BrainVision float32 without additional filtering.",
+  "description": "This dataset contains two examples of subthalamic local field potential recordings from one participant with Parkinson's disease, acquired at rest while off and on levodopa. It is a small subset of the wider study (Yeh et al., 2020). Signals were recorded from six bipolar contact pairs on bilateral Medtronic 3389 leads at 1000 Hz. The data were converted to BIDS iEEG format from the original Oxford MRC BNDU release to support analysis of non-linearities in local field potential oscillations.",
+  "methods_description": "Local field potentials were recorded while the participant sat quietly, using adjacent bipolar contact pairs 01, 12 and 23 on right and left Medtronic 3389 leads. Signals were amplified with a Texas Instruments INA 128 amplifier (1-250 Hz bandpass) and digitized at 1000 Hz with a Cambridge Electronic Design 1401. The two runs, OFF levodopa (196.425 s) and ON levodopa (188.716 s), were converted to multiplexed BrainVision float32 without additional filtering.",
   "license": "CC-BY-SA-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -30,12 +30,7 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D007980"
     },
     {
-      "term": "Deep Brain Stimulation",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D046690"
-    },
-    {
-      "term": "non-linear oscillations"
+      "term": "deep brain stimulation electrodes"
     }
   ],
   "related_identifiers": [
@@ -69,5 +64,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "e5bbde4d3d9dcf864dfa5159be62129971227d2622622e698ee68cd870bb208c"
+  "source_hash": "67591d1978d6947b7cfdd683ca7dde16c517701bf3dee6c6ae8ee5848c027a22"
 }

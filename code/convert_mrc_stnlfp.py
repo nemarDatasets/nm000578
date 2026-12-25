@@ -259,7 +259,7 @@ def s154():
     rec = "'Analysis of non-linearities' (https://data.mrc.ox.ac.uk/data-set/analysis_of_non-linearities)"
     wjson(os.path.join(OUT, "dataset_description.json"), {
         "Name": "Analysis of non-linearities in local field potential oscillations",
-        "BIDSVersion": "1.10.0", "DatasetType": "raw", "License": "CC-BY-SA-4.0", "Authors": ["Yeh, C.-H."],
+        "BIDSVersion": "1.10.0", "DatasetType": "raw", "License": "CC-BY-SA-4.0", "Authors": ["Yeh CH"],
         "HowToAcknowledge": "Cite Yeh C-H et al. 2020, Clin Neurophysiol 131:2086 and the MRC BNDU record 'Analysis of non-linearities' (University of Oxford, 2020).",
         "ReferencesAndLinks": ["https://data.mrc.ox.ac.uk/data-set/analysis_of_non-linearities"],
         "SourceDatasets": [{"URL": "https://data.mrc.ox.ac.uk/data-set/analysis_of_non-linearities", "Version": "PD_sharp_DoN_share.zip 7,538,929 B sha256 1c9e8955842747b0c35af19c8568441edb281f340acbf52821a118bf8efa14e0"}],
@@ -293,7 +293,7 @@ if __name__ == "__main__":
     os.makedirs(OUT, exist_ok=True)
     recs, subs, hrs, src_ok = nfb() if MODE == "nfb" else s154()
     os.makedirs(os.path.join(OUT, "code"), exist_ok=True)
-    for fn in (os.path.abspath(__file__), f"{R}/harness/b3w3_common.py"):
+    for fn in (os.path.abspath(__file__), os.path.join(os.path.dirname(os.path.abspath(__file__)), "b3w3_common.py")):
         shutil.copy(fn, os.path.join(OUT, "code", os.path.basename(fn)))
     json.dump(recs, open(os.path.join(OUT, "code", "conversion_report.json"), "w"), indent=0, default=str)
     key = "roundtrip_f32" if MODE == "nfb" else "roundtrip"

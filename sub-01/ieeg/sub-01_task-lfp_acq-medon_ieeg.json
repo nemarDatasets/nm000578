@@ -1,15 +1,17 @@
 {
   "TaskName": "lfp",
-  "TaskDescription": "Example raw STN LFP recording; the release does not describe the task (Yeh et al. 2020 analyse resting LFP)",
+  "TaskDescription": "Subthalamic local field potentials during quiet sitting, off or on levodopa as indicated by the acquisition label.",
   "SamplingFrequency": 1000.0,
   "PowerLineFrequency": 50,
   "SoftwareFilters": "n/a",
-  "iEEGReference": "bipolar between neighbouring DBS contacts (column names rstn01..lstn23)",
+  "iEEGReference": "Adjacent bipolar DBS contact pairs 01, 12 and 23 in each hemisphere",
   "iEEGGround": "n/a",
   "DBSChannelCount": 6,
   "ECOGChannelCount": 0,
   "SEEGChannelCount": 0,
   "RecordingType": "continuous",
   "RecordingDuration": 188.716,
-  "Medication": "levodopa ON (release file name ONx.txt)"
+  "Medication": "levodopa ON (release file name ONx.txt)",
+  "Manufacturer": "Cambridge Electronic Design",
+  "ManufacturersModelName": "1401"
 }

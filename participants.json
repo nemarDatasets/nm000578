@@ -1,5 +1,8 @@
 {
   "diagnosis": {
     "Description": "release README: a patient with Parkinson's disease"
+  },
+  "participant_id": {
+    "Description": "Local participant label shared by the two medication conditions."
   }
 }

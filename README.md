@@ -32,3 +32,7 @@ NeuralReport covers both recordings and their timelines. Its five timeline entri
 The [study methods](https://pmc.ncbi.nlm.nih.gov/articles/PMC7115847/) state the following.
 
 > All experimental protocols were approved by the local ethics committee (at the Charité, University Medicine Berlin, Campus Virchow, Berlin, Germany) and all participants gave their written informed consent.
+
+## Directory layout
+
+The root participant table and JSON dictionary describe the labels used in the subject folders. Each `sub-*/ieeg/` directory groups the BrainVision signal (.eeg), header (.vhdr) and marker (.vmrk) files with their recording metadata, channel and event tables, and electrode information. Conversion scripts are in `code/`. The QC report and its summary are in `derivatives/neuralreport/`.

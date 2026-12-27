@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "enriched",
   "title": "Analysis of non-linearities in local field potential oscillations: subthalamic nucleus recordings in Parkinson's disease OFF and ON medication",
-  "description": "This dataset contains two examples of subthalamic local field potential recordings from one participant with Parkinson's disease, acquired at rest while OFF and ON levodopa. Signals were recorded from six bipolar channels (contact pairs 01, 12, 23) on right and left Medtronic 3389 leads at 1000 Hz. It is a BIDS conversion of an Oxford MRC BNDU dataset supporting analysis of non-linearities in local field potential oscillations.",
-  "methods_description": "Acquisition details come from the wider study from which these two example recordings were taken. Local field potentials were recorded while participants sat quietly, using bipolar contact pairs on Medtronic 3389 leads in both hemispheres. Signals were amplified with a Texas Instruments INA 128 amplifier (1-250 Hz bandpass) and digitized at 1000 Hz with a Cambridge Electronic Design 1401. The OFF and ON levodopa example runs from one participant lasted about 196 s and 189 s respectively, and were converted to multiplexed BrainVision float32 without extra filtering.",
+  "description": "Raw BIDS iEEG dataset containing two example subthalamic nucleus local field potential recordings from one participant with Parkinson's disease, acquired at rest OFF and ON levodopa. Six bipolar channels from bilateral Medtronic 3389 leads were sampled at 1000 Hz. The data are a conversion of an Oxford MRC BNDU release supporting analysis of non-linearities in LFP oscillations.",
+  "methods_description": "Local field potentials were recorded while the participant sat quietly, from adjacent bipolar contact pairs 01, 12 and 23 on right and left Medtronic 3389 leads. Signals were acquired with a Texas Instruments INA 128 amplifier (1-250 Hz bandpass) and a Cambridge Electronic Design 1401 digitizer at 1000 Hz. The OFF recording lasted 196.425 s and the ON recording 188.716 s, and both were converted to multiplexed BrainVision float32 without additional filtering.",
   "license": "CC-BY-SA-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -17,7 +17,9 @@
       "term": "local field potentials"
     },
     {
-      "term": "subthalamic nucleus"
+      "term": "Subthalamic Nucleus",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D020531"
     },
     {
       "term": "Parkinson Disease",
@@ -25,10 +27,18 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D010300"
     },
     {
-      "term": "levodopa"
+      "term": "Levodopa",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D007980"
     },
     {
-      "term": "deep brain stimulation"
+      "term": "deep brain stimulation electrodes"
+    },
+    {
+      "term": "non-linearity"
+    },
+    {
+      "term": "neural oscillations"
     }
   ],
   "related_identifiers": [
@@ -62,5 +72,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "67591d1978d6947b7cfdd683ca7dde16c517701bf3dee6c6ae8ee5848c027a22"
+  "source_hash": "0075468e942935d409d97c17437df0bfb8f072e388626fc940fe1439be4292fc"
 }

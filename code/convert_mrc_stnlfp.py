@@ -156,7 +156,7 @@ def nfb():
     hrs = sum(r["dur_s"] for r in recs) / 3600
     rec = "doi:10.60964/bndu-4jde-7j28 (https://data.mrc.ox.ac.uk/data-set/lfps-and-eegs-patients-parkinsons-disease-during-neurofeedback-training)"
     wjson(os.path.join(OUT, "dataset_description.json"), {
-        "Name": "Analysis of non-linearities in local field potential oscillations",
+        "Name": "Analysis of non-linearities in local field potential oscillations: subthalamic nucleus recordings in Parkinson's disease OFF and ON medication",
         "BIDSVersion": "1.10.0", "DatasetType": "derivative", "License": "CC-BY-SA-4.0",
         "Authors": ["He, S.", "Brown, P.", "Tan, H."],
         "HowToAcknowledge": "Cite He S, Brown P, Tan H. LFPs and EEGs from patients with Parkinson's disease during neurofeedback training. University of Oxford, 2024. doi:10.60964/bndu-4jde-7j28; and He S et al. Subthalamic beta-targeted neurofeedback speeds up movement initiation but increases tremor in Parkinsonian patients. eLife 2020;9:e60979.",
@@ -258,7 +258,7 @@ def s154():
     wjson(os.path.join(OUT, "participants.json"), {"diagnosis": {"Description": "release README: a patient with Parkinson's disease"}})
     rec = "'Analysis of non-linearities' (https://data.mrc.ox.ac.uk/data-set/analysis_of_non-linearities)"
     wjson(os.path.join(OUT, "dataset_description.json"), {
-        "Name": "Analysis of non-linearities in local field potential oscillations",
+        "Name": "Analysis of non-linearities in local field potential oscillations: subthalamic nucleus recordings in Parkinson's disease OFF and ON medication",
         "BIDSVersion": "1.10.0", "DatasetType": "raw", "License": "CC-BY-SA-4.0", "Authors": ["Yeh CH"],
         "HowToAcknowledge": "Cite Yeh C-H et al. 2020, Clin Neurophysiol 131:2086 and the MRC BNDU record 'Analysis of non-linearities' (University of Oxford, 2020).",
         "ReferencesAndLinks": ["https://data.mrc.ox.ac.uk/data-set/analysis_of_non-linearities"],

@@ -1,4 +1,4 @@
-# Analysis of non-linearities in local field potential oscillations
+# Analysis of non-linearities in local field potential oscillations: subthalamic nucleus recordings in Parkinson's disease OFF and ON medication
 
 This raw BIDS iEEG dataset contains two examples of subthalamic local field potentials from one participant with Parkinson’s disease, recorded off and on levodopa.
 
